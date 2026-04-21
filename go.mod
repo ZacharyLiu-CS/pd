@@ -208,3 +208,5 @@ require (
 	moul.io/zapgorm2 v1.1.0 // indirect
 	sigs.k8s.io/yaml v1.4.0 // indirect
 )
+
+replace github.com/pingcap/tidb-dashboard => git.woa.com/EasyGraph/tikv/tidb-dashboard v0.0.0-20260331084302-b04b490f901a
